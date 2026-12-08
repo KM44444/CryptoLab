@@ -39,23 +39,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0112879073966519" />
-      <entry key="MS500" value="1.706542136191151" />
-      <entry key="S2" value="4.414473884788651" />
-      <entry key="S5" value="9.047274086373086" />
-      <entry key="S10" value="12.976548752479216" />
-      <entry key="S30" value="20.379587402066345" />
-      <entry key="S60" value="26.682334457664467" />
-      <entry key="M2" value="32.309940044082325" />
-      <entry key="M5" value="37.803128053323356" />
-      <entry key="M10" value="42.91550857377901" />
-      <entry key="M15" value="46.70471884493562" />
-      <entry key="M30" value="53.74399087303715" />
-      <entry key="H1" value="61.31710412379059" />
-      <entry key="H2" value="68.4623604910662" />
-      <entry key="H4" value="73.79421657585875" />
-      <entry key="D1" value="79.63741950834903" />
-      <entry key="W1" value="80.80089490418378" />
+      <entry key="MS100" value="1.0000000000020324" />
+      <entry key="MS500" value="1.0045877420750533" />
+      <entry key="S2" value="1.260255399421028" />
+      <entry key="S5" value="1.5836599577518935" />
+      <entry key="S10" value="1.7639764117771526" />
+      <entry key="S30" value="1.914169336516591" />
+      <entry key="S60" value="1.9561220301387219" />
+      <entry key="M2" value="1.9778149263223188" />
+      <entry key="M5" value="1.9910662001731423" />
+      <entry key="M10" value="1.9955230798974815" />
+      <entry key="M15" value="1.9970175122888447" />
+      <entry key="M30" value="2.0149223023234852" />
+      <entry key="H1" value="3.070923474607493" />
+      <entry key="H2" value="11.050526751634168" />
+      <entry key="H4" value="28.831148551595973" />
+      <entry key="D1" value="69.28015322430508" />
+      <entry key="W1" value="80.87778687769283" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -77,23 +77,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9836871445195916" />
-      <entry key="MS500" value="1.6972572015521237" />
-      <entry key="S2" value="4.407992982795134" />
-      <entry key="S5" value="9.041695111821971" />
-      <entry key="S10" value="12.97247498674408" />
-      <entry key="S30" value="20.37733598219757" />
-      <entry key="S60" value="26.680799359281814" />
-      <entry key="M2" value="32.30898689383309" />
-      <entry key="M5" value="37.80267442366733" />
-      <entry key="M10" value="42.91524635154899" />
-      <entry key="M15" value="46.70452538882961" />
-      <entry key="M30" value="53.7438753678098" />
-      <entry key="H1" value="61.31703488249607" />
-      <entry key="H2" value="68.46231999190543" />
-      <entry key="H4" value="73.79419405387623" />
-      <entry key="D1" value="79.63741533181425" />
-      <entry key="W1" value="80.80089429540396" />
+      <entry key="MS100" value="3.7571545817413466E-5" />
+      <entry key="MS500" value="0.1306146829936369" />
+      <entry key="S2" value="0.733128574122817" />
+      <entry key="S5" value="1.2609222097942334" />
+      <entry key="S10" value="1.5704230832399986" />
+      <entry key="S30" value="1.8404616121636792" />
+      <entry key="S60" value="1.9179636708502499" />
+      <entry key="M2" value="1.9583966892728049" />
+      <entry key="M5" value="1.9832158191823046" />
+      <entry key="M10" value="1.9915838965682453" />
+      <entry key="M15" value="1.9943882696934956" />
+      <entry key="M30" value="2.0136060828549347" />
+      <entry key="H1" value="3.0702637811135145" />
+      <entry key="H2" value="11.050192058004228" />
+      <entry key="H4" value="28.830975668432515" />
+      <entry key="D1" value="69.28012224339692" />
+      <entry key="W1" value="80.87778236154175" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -114,6 +114,7 @@
     "Python tests.Python tests in test_sha256.py.executor": "Run",
     "Python.aes.executor": "Run",
     "Python.hmac_demo.executor": "Run",
+    "Python.main.executor": "Run",
     "Python.otp.executor": "Run",
     "Python.sha256.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -135,32 +136,7 @@
       <recent name="C:\Users\Albar\PycharmProjects\CryptoLab\docs" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.otp">
-    <configuration name="aes" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="CryptoLab" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/algorithms" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/algorithms/aes.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
+  <component name="RunManager" selected="Python.main">
     <configuration name="hmac_demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="CryptoLab" />
       <option name="ENV_FILES" value="" />
@@ -178,6 +154,31 @@
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/algorithms/hmac_demo.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="CryptoLab" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -256,11 +257,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.main" />
         <item itemvalue="Python.otp" />
         <item itemvalue="Python.hmac_demo" />
         <item itemvalue="Python tests.Python tests in test_sha256.py" />
         <item itemvalue="Python.sha256" />
-        <item itemvalue="Python.aes" />
       </list>
     </recent_temporary>
   </component>
@@ -287,8 +288,9 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/CryptoLab$hmac_demo.coverage" NAME="hmac_demo Coverage Results" MODIFIED="1796758947830" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/algorithms" />
-    <SUITE FILE_PATH="coverage/CryptoLab$otp.coverage" NAME="otp Coverage Results" MODIFIED="1796760338342" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/algorithms" />
+    <SUITE FILE_PATH="coverage/CryptoLab$otp.coverage" NAME="otp Coverage Results" MODIFIED="1796766671706" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/algorithms" />
     <SUITE FILE_PATH="coverage/CryptoLab$.coverage" NAME=" Coverage Results" MODIFIED="1796747435994" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/CryptoLab$main.coverage" NAME="main Coverage Results" MODIFIED="1796768523335" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/CryptoLab$sha256.coverage" NAME="sha256 Coverage Results" MODIFIED="1796747135391" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/algorithms" />
     <SUITE FILE_PATH="coverage/CryptoLab$aes.coverage" NAME="aes Coverage Results" MODIFIED="1796685806577" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/algorithms" />
   </component>
