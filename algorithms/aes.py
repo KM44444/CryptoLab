@@ -86,21 +86,19 @@ if __name__ == "__main__":
         print("Error:", error)
 
 
-key = "1234567890ABCDEF"
+if __name__ == "__main__":
+    key = "1234567890ABCDEF"
 
-encrypted = encrypt("HELLO", key)
+    encrypted = encrypt("HELLO", key)
 
-tampered = (
-    encrypted[:-2]
-    + ("00" if encrypted[-2:] != "00" else "01")
-)
+    tampered = (
+        encrypted[:-2]
+        + ("00" if encrypted[-2:] != "00" else "01")
+    )
 
-try:
+    try:
+        decrypted = decrypt(tampered, key)
+        print("Decrypted:", decrypted)
 
-    decrypted = decrypt(tampered, key)
-
-    print("Decrypted:", decrypted)
-
-except ValueError:
-
-    print("Tampering detected!")
+    except ValueError:
+        print("Tampering detected!")

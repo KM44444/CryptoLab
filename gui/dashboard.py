@@ -67,6 +67,9 @@ def show_dashboard(parent, navigate):
         pady=(0, 25)
     )
 
+    ctk.CTkLabel(parent, text="97 unit tests + 12 GUI integration tests",
+                 font=("Segoe UI", 12), text_color=MUTED_TEXT).pack(anchor="w", pady=(0, 8))
+
     # Statistics section
     stats = ctk.CTkFrame(
         parent,
@@ -89,7 +92,7 @@ def show_dashboard(parent, navigate):
     cards = [
         ("Crypto Modules", "11", SECONDARY),
         ("Classical Ciphers", "4", PRIMARY),
-        ("Planned Unit Tests", "97", SUCCESS),
+        ("Automated Tests", "109", SUCCESS),
         ("Project Stages", "5", WARNING)
     ]
 

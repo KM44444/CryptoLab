@@ -71,7 +71,7 @@ def show_module(parent, page_name):
     if page_name in ("Security Analysis", "About Project"):
         card = _card(parent)
         _label(card, "Project information")
-        info = _box(card, 280)
+        info = _box(card, 340 if page_name == "About Project" else 280)
         if page_name == "Security Analysis":
             info.insert("1.0", "SECURITY OVERVIEW\n\n"
                 "• Caesar, Monoalphabetic, Playfair and Transposition are classical ciphers and are not secure today.\n"
@@ -88,13 +88,16 @@ def show_module(parent, page_name):
                 "IMPORTANT: This application is an educational lab. Do not use demo keys or DES/classical ciphers to protect real information.")
         else:
             info.insert("1.0", "CryptoLab\n\n"
+                "Developed by:\n"
+                "Amir Hany — 224101521\n"
+                "Faris Firas — 224101606\n\n"
                 "Purpose: demonstrate classical and modern cryptographic concepts through an interactive desktop interface.\n\n"
                 "Technology: Python, CustomTkinter and PyCryptodome / PyOTP.\n\n"
                 "Modules: Caesar, Monoalphabetic, Playfair, Columnar Transposition, DES, AES-GCM, RSA-OAEP, Hybrid Encryption, SHA-256, HMAC-SHA256 and TOTP.\n\n"
                 "Project structure:\n"
                 "• algorithms/ — cryptographic implementations\n"
                 "• gui/ — desktop interface and reusable page modules\n"
-                "• tests/ — unit tests\n"
+                "• tests/ — unit and GUI integration tests\n"
                 "• screenshots/ — test evidence\n"
                 "• docs/ — supporting documentation")
         info.configure(state="disabled")
